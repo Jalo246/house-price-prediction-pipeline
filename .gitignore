@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# MLflow and generated databases
+mlruns/
+mlartifacts/
+mlflow.db
+airflow.db
+
+# Airflow logs
+logs/
+airflow_logs.txt
+
+# Generated model files
+models/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
